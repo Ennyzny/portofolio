@@ -7,7 +7,7 @@ export const profile = {
   github: "https://github.com/Ennyzny",
   tagline: "Software Engineering Student — Web & Embedded",
   summary:
-    "Third-year Software Engineering student at the Faculty of Polytechnic Studies, University of Zenica. Passionate about building practical software, solving problems, and continuously improving my skills through hands-on projects. My interests span web development and embedded systems. I bring the same discipline I learned on the mat to every sprint — precise work, steady iteration, and a habit of finishing what I start.",
+    "Third-year Software Engineering student at the University of Zenica, building practical web software and exploring embedded systems and AI. The discipline I learned on the mat shows in every sprint: precise work, steady iteration, and finishing what I start.",
 };
 
 export const stats = [
@@ -69,6 +69,7 @@ export type Project = {
   category: ProjectCategory;
   link?: string;
   inDevelopment?: boolean;
+  image?: string;
 };
 
 export const projects: Project[] = [
@@ -108,35 +109,43 @@ export const projects: Project[] = [
   },
   {
     title: "Plaza",
-    subtitle: "Board game platform for local gaming communities",
-    description: "Party-games launchpad for the crew. Mobile-first hub + isolated game modules.",
-    tags: ["Next.js", "TypeScript", "Supabase", "Drizzle", "Tailwind CSS"],
+    subtitle: "Real-time party games for you and your crew",
+    description:
+      "Create a room, send the code and start playing — no installs, no accounts. A mobile-first game-night hub built from isolated game modules, with real-time rooms and EN/BS language support.",
+    tags: ["Next.js", "React", "TypeScript", "Supabase", "Drizzle", "Tailwind CSS"],
     category: "personal",
     link: "https://plaza-games.vercel.app/",
+    image: "/projects/plaza.png",
   },
   {
     title: "Wordle-BA",
-    subtitle: "Bosnian word guessing game with daily challenges",
-    description: "Wordle game but with bosnian words.",
-    tags: ["Vite", "JavaScript", "Tailwind CSS"],
+    subtitle: "Wordle-style word game for the Bosnian language",
+    description:
+      "A Wordle-style word-guessing game with a Bosnian keyboard (č, ć, š, ž, đ, dž, lj, nj), a daily challenge and a practice mode.",
+    tags: ["JavaScript", "Vite", "HTML", "CSS"],
     category: "personal",
     link: "https://wordle-ba.vercel.app/",
+    image: "/projects/wordle-ba.png",
   },
   {
     title: "Ko sam ja?",
-    subtitle: "Bosnian quiz game based on progressively revealed clues",
-    description: "Bosnian quiz game where players guess a person based on clues.",
-    tags: ["Next.js", "React", "TypeScript"],
+    subtitle: "Bosnian “guess the subject” quiz with progressive clues",
+    description:
+      "A Bosnian-language quiz where players guess the subject from clues that unlock one by one — fewer clues used means more points. Daily challenge and free play, with streak tracking.",
+    tags: ["Next.js", "React", "TypeScript", "CSS"],
     category: "personal",
     link: "https://ko-sam-ja-kviz.vercel.app/",
+    image: "/projects/ko-sam-ja.png",
   },
   {
-    title: "Salon Booking Platform",
-    subtitle: "White-label booking apps for salons and service businesses",
+    title: "Melura Booking Platform",
+    subtitle: "Multi-tenant booking platform for salons and service businesses",
     description:
-      "Native booking apps for hair and beauty salons, dental offices, and other service businesses. One Flutter codebase and a multi-tenant backend produce separately branded apps for each client, with a client app, an admin app, and a super-admin console.",
-    tags: ["Flutter", "Dart", "Supabase", "PostgreSQL", "Firebase FCM", "Next.js"],
+      "Native booking platform for hair and beauty salons and other service businesses, built together with a colleague. One Flutter codebase and a shared backend power multiple independently branded client apps. The repository is private while the project is in active development; the landing page is live.",
+    tags: ["Flutter", "Supabase", "Firebase FCM", "Next.js"],
     category: "personal",
+    link: "https://melura.vercel.app",
+    image: "/projects/melura.png",
     inDevelopment: true,
   },
 ];
@@ -145,13 +154,14 @@ export const skills = {
   "Frontend & Mobile": ["React", "Next.js", "TypeScript", "Tailwind CSS", "HTML5", "CSS3", "Flutter"],
   "Other technologies": ["C#", ".NET", "MySQL", "SQL Server", "Supabase"],
   Tools: ["Git", "GitHub", "Docker"],
+  "Currently learning": ["AI Engineering", "Machine Learning", "Embedded Systems"],
 };
 
 export const softSkills = ["Teamwork", "Responsibility", "Communication", "Organization", "Fast learning"];
 
 export const languages = [
   { name: "Bosnian", level: "Native" },
-  { name: "English", level: "Advanced" },
+  { name: "English", level: "C1" },
 ];
 
 export const additional = [

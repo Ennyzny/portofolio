@@ -1,3 +1,4 @@
+import Image from "next/image";
 import SectionHeading from "./SectionHeading";
 import { projects, projectCategories } from "@/lib/data";
 
@@ -8,8 +9,20 @@ function ProjectCard({ project, index }: { project: (typeof projects)[number]; i
       {...(project.link
         ? { href: project.link, target: "_blank", rel: "noopener noreferrer" }
         : {})}
-      className="group relative flex flex-col border border-line bg-ink-900 p-6 transition-colors hover:border-gold-400/50 sm:p-7"
+      className="group relative flex flex-col border border-line bg-ink-900 transition-colors hover:border-gold-400/50"
     >
+      {project.image && (
+        <div className="relative aspect-[16/10] w-full overflow-hidden border-b border-line bg-ink-900">
+          <Image
+            src={project.image}
+            alt={`${project.title} screenshot`}
+            fill
+            sizes="(min-width: 640px) 50vw, 100vw"
+            className="object-cover object-top transition-transform duration-500 group-hover:scale-[1.03]"
+          />
+        </div>
+      )}
+      <div className="relative flex flex-1 flex-col p-6 sm:p-7">
       <div className="absolute right-6 top-6 flex items-center gap-3">
         {project.link && (
           <span className="flex items-center gap-1.5 font-mono text-[11px] uppercase tracking-[0.08em] text-teal-300">
@@ -43,6 +56,7 @@ function ProjectCard({ project, index }: { project: (typeof projects)[number]; i
             {tag}
           </span>
         ))}
+      </div>
       </div>
     </Wrapper>
   );

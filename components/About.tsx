@@ -12,10 +12,11 @@ export default function About() {
          <p className="text-lg leading-relaxed text-paper/90 sm:text-xl">
             Third-year Software Engineering student with a Computer Science and Informatics
             Technician background. Familiar with{" "}
-            <span className="text-gold-300">C#, C++,</span> and{" "}
-            <span className="text-gold-300">React / Next.js</span>, with a growing focus
-            on frontend development and practical experience building responsive,
-            component-based web interfaces.
+            <span className="text-gold-300">C# / .NET</span>,{" "}
+            <span className="text-gold-300">React / Next.js</span> and{" "}
+            <span className="text-gold-300">Flutter</span>, with practical experience
+            building responsive web interfaces and full-stack apps on Supabase. Currently
+            learning AI engineering, machine learning and embedded systems.
           </p>
 
           <div className="mt-8 flex items-center gap-2 font-mono text-xs uppercase tracking-[0.12em] text-muted">
