@@ -118,26 +118,6 @@ export const projects: Project[] = [
     image: "/projects/plaza.png",
   },
   {
-    title: "Wordle-BA",
-    subtitle: "Wordle-style word game for the Bosnian language",
-    description:
-      "A Wordle-style word-guessing game with a Bosnian keyboard (č, ć, š, ž, đ, dž, lj, nj), a daily challenge and a practice mode.",
-    tags: ["JavaScript", "Vite", "HTML", "CSS"],
-    category: "personal",
-    link: "https://wordle-ba.vercel.app/",
-    image: "/projects/wordle-ba.png",
-  },
-  {
-    title: "Ko sam ja?",
-    subtitle: "Bosnian “guess the subject” quiz with progressive clues",
-    description:
-      "A Bosnian-language quiz where players guess the subject from clues that unlock one by one — fewer clues used means more points. Daily challenge and free play, with streak tracking.",
-    tags: ["Next.js", "React", "TypeScript", "CSS"],
-    category: "personal",
-    link: "https://ko-sam-ja-kviz.vercel.app/",
-    image: "/projects/ko-sam-ja.png",
-  },
-  {
     title: "Melura Booking Platform",
     subtitle: "Multi-tenant booking platform for salons and service businesses",
     description:
@@ -146,7 +126,7 @@ export const projects: Project[] = [
     category: "personal",
     link: "https://melura.vercel.app",
     image: "/projects/melura.png",
-    inDevelopment: true,
+    inDevelopment: false,
   },
 ];
 
